@@ -5,8 +5,8 @@ Is integrated with Map. So everything will be displayed right there.
 Also provides info about weather conditions for specified city.
 
 
-## [Additional specification](https://github.com/tp2020/labrabota10gruppa1-vm/wiki/Additional-specification)
-## [DataBase scheme](https://github.com/tp2020/labrabota10gruppa1-vm/wiki/Database-scheme)
-## [Class diagram](https://github.com/tp2020/labrabota10gruppa1-vm/wiki/Class-diagram)
-## [Functional requirements](https://github.com/tp2020/labrabota10gruppa1-vm/wiki/Functional-requiements)
-## [Presentation](https://github.com/tp2020/labrabota10gruppa1-vm/wiki/Presentation)
+## [Additional specification](https://github.com/rexxmagtar/beerfornofear/wiki/Additional-specification)
+## [DataBase scheme](https://github.com/rexxmagtar/beerfornofear/wiki/Database-schema)
+## [Class diagram](https://github.com/rexxmagtar/beerfornofear/wiki/Class-diagram)
+## [Functional requirements](https://github.com/rexxmagtar/beerfornofear/wiki/Functional-requierments)
+## [Presentation](https://github.com/rexxmagtar/beerfornofear/wiki/Presentation)
