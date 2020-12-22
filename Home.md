@@ -1,9 +1,7 @@
 # Short description
-This app helps to book tickets for international buss routes.
-Show all needed info about different routes.
-Is integrated with Map. So everything will be displayed right there.
-Also provides info about weather conditions for specified city.
-
+In this application you can browse the catalog of alcoholic drinks and add them to your favorites. 
+It is also possible to view various events that can be an occasion to celebrate and have a beer.
+You can add your own events and receive notifications.
 
 ## [Additional specification](https://github.com/rexxmagtar/beerfornofear/wiki/Additional-specification)
 ## [DataBase scheme](https://github.com/rexxmagtar/beerfornofear/wiki/Database-schema)
