@@ -4,7 +4,7 @@
 - notifies user about holidays (reason to drink beer)
 - saves user custom holidays
 
-![Use-case diagram](https://github.com/tp2020/labrabota10gruppa1-vm/blob/master/Docs/use-case.png)
+![Use-case diagram](https://github.com/rexxmagtar/beerfornofear/blob/main/useCase.png)
 
 ## Scenarios
 1. User runs beer catalog
