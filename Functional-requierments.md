@@ -1,22 +1,22 @@
-Give the following information:
-- for each rout - dispaly all stations of departure. Also provide info about prise, duration, free seats.
-- for each City - display current weather information
+- dispalys inforamtion about different types of beer
+- dispalys inforamtion about different local bars.
+- saves favorite type of beer on device.
+- notifies user about holidays (reason to drink beer)
+- saves user custom holidays
 
 ![Use-case diagram](https://github.com/tp2020/labrabota10gruppa1-vm/blob/master/Docs/use-case.png)
 
 ## Scenarios
-1. User runs app for the first time
- - 1.1 User registers new profile
- - 1.2 Main menu appears
+1. User runs beer catalog
+ - 1.1 New beers types appear
+ - 1.2 User checks additional description
+ - 1.3 User saves beer type to favorite
 
-2. User runs already configurated app
- - 2.1 User logins using his name or password
- - 2.2 Main menu appears
+2. User runs holiday catalog
+ - 2.1 New holidayes appear
+ - 2.2 User modifies holiday info
+ - 2.3 User adds new custom holiday
 
-3. User Gets requested info
- - 3.1 User fills inserts Cities names for route.
- - 3.2 User gets requested info , displayed on map and in the table.
-
-4. User wants to get weather info
- - 4.1 User clicks on desired city icon
- - 4.2 Weather info gets displayed on the screen
+3. User runs map
+ - 3.1 User clicks on desired bar
+ - 3.2 Additional informantion about bar appears
